@@ -1,6 +1,13 @@
 {
   "cs": [
       {
+        "title": "Pořadí 2. série",
+        "text": "Všechna řešení 2. série jsou opravená a díky tomu se na webu objevila výsledková listina! Jak jste si vedli, zjistíte v záložce pořadí. Gratulujeme ke krásným výsledkům a těšíme se na vaše řešení 3. série. Deadline je 4. ledna 2027",
+        "date": "8. prosince 2026",
+        "link": ":Default:Results:",
+        "link-text": "Pořadí"
+      },  
+      {
         "title": "Zadání 3. série",
         "text": "2. série je za námi. Čekání na výsledkovou listinu si můžete zkrátit řešením už 3. letošní série, která právě přistála na webu. Na její odevzdání máte čas do 4. ledna.",
         "date": "25. listopadu 2026",
@@ -20,13 +27,6 @@
       "date": "2. listopadu 2026",
       "link": ":Default:Events:tabor",
       "link-text": "Tábory Výfuku"
-    },
-    {
-      "title": "Pořadí 1. série",
-      "text": "1. série nověho ročníku je za námi už delší dobu, ale konečně se můžete podívat jak se vám dařilo. Gratulujeme ke krásným výsledkům. Také si můžete prohlédnout vzorová řešení a zjistit, kde jste ztratili body a jak své řešení příště vylepšit.",
-      "date": "27. října 2026",
-      "link": ":Default:Results:",
-      "link-text": "Pořadí"
     }
   ]
 }
