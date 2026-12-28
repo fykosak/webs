@@ -1,6 +1,13 @@
 {
   "cs": [
       {
+        "title": "Přihlašování na víkendovku se blíží!",
+        "text": "S novým rokem se nám blíží i přihlašování na letošní Zimní víkendovku. V první fázi, která začíná 3. 1. 2027 20:00, se mohou přihlašovat řešitelé, kteří se v 2. sérii umístili do 7. místa. Na rozmyšlenou budou mít jeden týden, jelikož od 10. 1. 2027 20:00 se budou moct přihlásit všichni účastníci, kteří se umístili do 50. místa. Přihlašování bude otevřené až do 24. 1. 2027 20:00. Pokud se stále rozmýšlíte, jestli se chcete víkendovky účastnit, můžete se podívat na stránku jí věnovanou!",
+        "date": "29. prosince 2026",
+        "link": "https://vyfuk.org/akce/detail/214",
+        "link-text": "Zimní víkendovka"
+      },
+      {
         "title": "Pořadí 2. série",
         "text": "Všechna řešení 2. série jsou opravená a díky tomu se na webu objevila výsledková listina! Jak jste si vedli, zjistíte v záložce pořadí. Gratulujeme ke krásným výsledkům a těšíme se na vaše řešení 3. série. Deadline je 4. ledna 2027",
         "date": "8. prosince 2026",
@@ -20,13 +27,6 @@
       "date": "14. listopadu 2026",
       "link": ":Default:Events:vikendovka",
       "link-text": "Víkendovky Výfuku"
-      },
-      {
-      "title": "Informace k Letnímu táboru 2027",
-      "text": "Letní tábor Výfuku se tentokrát bude konat od 25. července do 7. srpna 2027 na chatě Bratrouchov, kde si společně užijeme krásy Krkonoš. Místo na táboře mají jisté všichni, kteří se ve výsledkové listině po 3. sérii umístili do 7. místa. V další vlně přihlašování se však dostane řada i na další řešitele. Pokud se chcete dozvědět více informací o našich Letních táborech, podívejte se na stánky táborů.",
-      "date": "2. listopadu 2026",
-      "link": ":Default:Events:tabor",
-      "link-text": "Tábory Výfuku"
-    }
+      }
   ]
 }
