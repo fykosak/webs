@@ -28,6 +28,13 @@
   ],
   "en": [
     {
+      "title": "Changes made to the problem statement of Problem 1, Series 4",
+      "text": "Due to an error in the translation process, the problem statement has been initially published with a different numerical values than intended. The issue has been since corrected. We apologize for the confusion.",
+      "link": "https://fykos.org/problems/40/4",
+      "link-text": "Problem statements",
+      "color": "fykos"
+    },
+    {
       "title": "Registration for Fyziklání is now open",
       "text": "We have opened registration for Fyziklání 2027, which will take place on February 13 in Prague. You can look forward to a team-based competition focused on solving interesting physics problems, as well as a rich accompanying program. So don't hesitate and register your team!",
       "link": "https://fyziklani.org/registration",
